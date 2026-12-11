@@ -2,7 +2,7 @@
 
 > Convert milliseconds to a human readable string: `1337000000` → `15d 11h 23m 20s`
 
-*See [`parse-duration-ms`](https://github.com/sindresorhus/parse-duration-ms) for the inverse.*
+See [`parse-duration-ms`](https://github.com/sindresorhus/parse-duration-ms) to parse duration strings such as `1h 30m`. It is not a round-trip inverse of this formatter: it does not accept all output formats (for example, `1y` or `1:35.5`), and formatting can discard precision (`1337` ms becomes `1.3s`).
 
 ## Install
 
